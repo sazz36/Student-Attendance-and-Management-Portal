@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="411.0" prefWidth="619.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.studentmangementsystem.StudentFormController">
+    <children>
+        <Label layoutX="251.0" layoutY="38.0" prefHeight="25.0" prefWidth="103.0" text="Student Form " textFill="#26a391">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+        <Label layoutX="104.0" layoutY="86.0" text="First Name " />
+        <Label layoutX="104.0" layoutY="124.0" text="Student ID" />
+        <Label layoutX="104.0" layoutY="159.0" text="Username" />
+        <Label layoutX="104.0" layoutY="196.0" text="Password" />
+        <Label layoutX="104.0" layoutY="228.0" text="Contact " />
+        <Label layoutX="334.0" layoutY="228.0" text="Address" />
+        <Label layoutX="334.0" layoutY="86.0" text="Last Name" />
+        <Label layoutX="334.0" layoutY="124.0" text="Email Address" />
+        <Label layoutX="334.0" layoutY="159.0" text="Faculty " />
+        <Label layoutX="334.0" layoutY="196.0" text="DOB" />
+        <Label layoutX="163.0" layoutY="276.0" text="Gender" />
+
+        <TextField fx:id="firstNameField" layoutX="179.0" layoutY="82.0" prefHeight="25.0" prefWidth="127.0" />
+        <TextField fx:id="studentIdField" layoutX="177.0" layoutY="120.0" prefHeight="25.0" prefWidth="127.0" />
+        <TextField fx:id="usernameField" layoutX="177.0" layoutY="159.0" prefHeight="25.0" prefWidth="127.0" />
+        <PasswordField fx:id="passwordField" layoutX="177.0" layoutY="192.0" prefHeight="25.0" prefWidth="127.0" />
+        <TextField fx:id="contactField" layoutX="177.0" layoutY="224.0" prefHeight="25.0" prefWidth="127.0" />
+        <TextField fx:id="addressField" layoutX="426.0" layoutY="224.0" prefHeight="25.0" prefWidth="127.0" />
+        <TextField fx:id="lastNameField" layoutX="426.0" layoutY="82.0" prefHeight="25.0" prefWidth="127.0" />
+        <TextField fx:id="emailField" layoutX="426.0" layoutY="120.0" prefHeight="25.0" prefWidth="127.0" />
+        <TextField fx:id="facultyField" layoutX="426.0" layoutY="155.0" prefHeight="25.0" prefWidth="127.0" />
+        <DatePicker fx:id="dobDatePicker" layoutX="426.0" layoutY="188.0" prefHeight="25.0" prefWidth="136.0" />
+        <RadioButton fx:id="maleRadioButton" layoutX="220.0" layoutY="276.0" mnemonicParsing="false" text="Male" />
+        <RadioButton fx:id="femaleRadioButton" layoutX="296.0" layoutY="276.0" mnemonicParsing="false" text="Female" />
+        <Button fx:id="submitButton" layoutX="163.0" layoutY="322.0" mnemonicParsing="false" text="Submit" wrapText="true" />
+      <Button fx:id="backButton" layoutX="362.0" layoutY="322.0" mnemonicParsing="false" text="Back" wrapText="true" />
+    </children>
+</AnchorPane>

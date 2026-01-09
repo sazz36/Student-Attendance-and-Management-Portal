@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="702.0" prefWidth="1237.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.studentmangementsystem.StudentDashboardController">
+    <children>
+        <Rectangle fx:id="headerRectangle" arcHeight="5.0" arcWidth="5.0" fill="#2ff1ce" height="731.0" stroke="BLACK" strokeType="INSIDE" width="200.0" />
+        <Rectangle fx:id="navBarRectangle" arcHeight="5.0" arcWidth="5.0" fill="#e8d7e3" height="91.0" layoutX="199.0" stroke="BLACK" strokeType="INSIDE" width="1090.0" />
+        <Label fx:id="welcomeLabel" layoutX="229.0" layoutY="28.0" prefHeight="56.0" prefWidth="531.0" text="Welcome to Student Management System " textFill="#9a9002">
+            <font>
+                <Font size="27.0" />
+            </font>
+        </Label>
+        <Button fx:id="counsellingButton" layoutX="26.0" layoutY="287.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="148.0" text="Counselling" />
+        <Button fx:id="libraryButton" layoutX="26.0" layoutY="474.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="148.0" text="Library" />
+        <Button fx:id="studentReportButton" layoutX="26.0" layoutY="227.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="148.0" text="Student Report " />
+        <Button fx:id="studentFormButton" layoutX="25.0" layoutY="170.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="148.0" text="Student Form " />
+        <Button fx:id="questionFormButton" layoutX="26.0" layoutY="341.0" prefHeight="25.0" prefWidth="148.0" text="Question Form " />
+        <Button fx:id="studentProblemFormButton" layoutX="25.0" layoutY="413.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="148.0" text="Student Problem Form" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c0e4ed" height="56.0" layoutX="199.0" layoutY="81.0" stroke="BLACK" strokeType="INSIDE" width="1090.0" />
+        <Label layoutX="216.0" layoutY="84.0" prefHeight="49.0" prefWidth="911.0" text="“Learn as much as you can while you are young, since life becomes too busy later.” ">
+            <font>
+                <Font size="24.0" />
+            </font>
+        </Label>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1fffed" height="104.0" layoutX="199.0" layoutY="136.0" stroke="BLACK" strokeType="INSIDE" width="270.0" />
+        <Label layoutX="204.0" layoutY="138.0" text="NUMBER OF STUDENTS">
+            <font>
+                <Font name="Cambria" size="25.0" />
+            </font>
+        </Label>
+        <Label fx:id="numberOfStudentsLabel" layoutX="291.0" layoutY="183.0" prefHeight="36.0" prefWidth="52.0" text="44">
+            <font>
+                <Font name="Book Antiqua" size="25.0" />
+            </font>
+        </Label>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c2c3d7" height="104.0" layoutX="466.0" layoutY="136.0" stroke="BLACK" strokeType="INSIDE" width="229.0" />
+        <Label layoutX="510.0" layoutY="138.0" text="FACULTIES">
+            <font>
+                <Font size="25.0" />
+            </font>
+        </Label>
+        <Label fx:id="facultiesLabel" layoutX="568.0" layoutY="184.0" prefHeight="30.0" prefWidth="24.0" text="4">
+            <font>
+                <Font name="Calibri" size="25.0" />
+            </font>
+        </Label>
+        <BarChart layoutX="199.0" layoutY="403.0" prefHeight="282.0" prefWidth="309.0">
+            <xAxis>
+                <CategoryAxis side="BOTTOM" />
+            </xAxis>
+            <yAxis>
+                <NumberAxis side="LEFT" />
+            </yAxis>
+        </BarChart>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="194.0" layoutX="254.0" layoutY="465.0" stroke="BLACK" strokeType="INSIDE" width="25.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#2b7523" height="112.0" layoutX="278.0" layoutY="548.0" stroke="BLACK" strokeType="INSIDE" width="25.0" />
+        <Label layoutX="252.0" layoutY="667.0" text="Boys " />
+        <Label layoutX="281.0" layoutY="667.0" text="Girls" />
+        <Label layoutX="291.0" layoutY="681.0" text="Distrubition of  students">
+            <font>
+                <Font size="19.0" />
+            </font></Label>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#0feef2" height="104.0" layoutX="694.0" layoutY="136.0" stroke="BLACK" strokeType="INSIDE" width="200.0" />
+        <BarChart layoutX="566.0" layoutY="396.0" prefHeight="282.0" prefWidth="651.0">
+            <xAxis>
+                <CategoryAxis side="BOTTOM" />
+            </xAxis>
+            <yAxis>
+                <NumberAxis side="LEFT" />
+            </yAxis>
+        </BarChart>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1fdb" height="186.0" layoutX="617.0" layoutY="466.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b5c6b6" height="124.0" layoutX="641.0" layoutY="528.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Label layoutX="733.0" layoutY="686.0" text="Attendance oF the Students">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+        <Label layoutX="731.0" layoutY="137.0" text="TEACHERS">
+            <font>
+                <Font size="27.0" />
+            </font>
+        </Label>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#3fdfb4" height="142.0" layoutX="197.0" layoutY="237.0" stroke="BLACK" strokeType="INSIDE" width="1090.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="49.0" layoutX="201.0" layoutY="239.0" stroke="BLACK" strokeType="INSIDE" width="208.0" />
+        <Label layoutX="201.0" layoutY="249.0" text="ANNOUNCEMENTS " textFill="#f2044c">
+            <font>
+                <Font name="Corbel" size="24.0" />
+            </font>
+        </Label>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#a79ff2" height="39.0" layoutX="199.0" layoutY="289.0" stroke="BLACK" strokeType="INSIDE" width="591.0" />
+        <Label layoutX="162.0" layoutY="291.0" />
+        <Label layoutX="215.0" layoutY="294.0" text="JULY 21 " />
+        <Label layoutX="303.0" layoutY="294.0" text="Call for Voulunters fot the upcomming Event!!!!! " />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#a79ff2" height="36.0" layoutX="199.0" layoutY="332.0" stroke="BLACK" strokeType="INSIDE" width="591.0" />
+        <Label layoutX="215.0" layoutY="345.0" text="JULY 21 " />
+        <Label layoutX="303.0" layoutY="345.0" text="Reminder For the  Regestration of the Student " />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1fdb" height="186.0" layoutX="694.0" layoutY="466.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b5c6b6" height="104.0" layoutX="718.0" layoutY="548.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1fdb" height="165.0" layoutX="766.0" layoutY="487.0" stroke="BLACK" strokeType="INSIDE" width="29.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b5c6b6" height="124.0" layoutX="793.0" layoutY="528.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1fdb" height="152.0" layoutX="843.0" layoutY="500.0" stroke="BLACK" strokeType="INSIDE" width="29.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b5c6b6" height="132.0" layoutX="870.0" layoutY="520.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b5c6b6" height="132.0" layoutX="950.0" layoutY="520.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1fdb" height="112.0" layoutX="921.0" layoutY="540.0" stroke="BLACK" strokeType="INSIDE" width="29.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1fdb" height="91.0" layoutX="1001.0" layoutY="561.0" stroke="BLACK" strokeType="INSIDE" width="29.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b5c6b6" height="165.0" layoutX="1030.0" layoutY="487.0" stroke="BLACK" strokeType="INSIDE" width="24.0" />
+        <Label layoutX="627.0" layoutY="659.0" text="Sunday " />
+        <Label layoutX="685.0" layoutY="659.0" text="Monday" />
+        <Label layoutX="771.0" layoutY="659.0" text="Tuesday" />
+        <Label layoutX="848.0" layoutY="659.0" text="Wednesday" />
+        <Label layoutX="919.0" layoutY="659.0" text="Thusday" />
+        <Label layoutX="1008.0" layoutY="659.0" text="Friday" />
+        <Label layoutX="1066.0" layoutY="408.0" text="Legends" />
+        <Label layoutX="1076.0" layoutY="431.0" text="Boys" />
+        <Label layoutX="1076.0" layoutY="456.0" text="Girls" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#a308ab" height="10.0" layoutX="1111.0" layoutY="431.0" stroke="BLACK" strokeType="INSIDE" width="18.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b9c9c7" height="10.0" layoutX="1111.0" layoutY="461.0" stroke="BLACK" strokeType="INSIDE" width="18.0" />
+        <Button fx:id="mathQuestionButton" layoutX="27.0" layoutY="105.0" prefHeight="28.0" prefWidth="149.0" text="Math Questions" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b377e4" height="104.0" layoutX="892.0" layoutY="136.0" stroke="BLACK" strokeType="INSIDE" width="217.0" />
+        <Label layoutX="896.0" layoutY="139.0" prefHeight="35.0" prefWidth="208.0" text="Number of Books ">
+            <font>
+                <Font size="24.0" />
+            </font>
+        </Label>
+      <Text layoutX="25.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="IIMS COLLEGE">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+        <Button fx:id="logoutButton" layoutX="73.0" layoutY="577.0" onAction="#handleLogoutButtonAction" text="Logout" />
+    </children>
+</AnchorPane>

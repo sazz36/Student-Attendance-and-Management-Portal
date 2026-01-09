@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.studentmangementsystem.AttendanceFormController">
+    <children>
+        <TableView fx:id="attendanceTable" layoutX="50.0" layoutY="50.0" prefHeight="300.0" prefWidth="400.0">
+            <columns>
+                <TableColumn fx:id="nameColumn" prefWidth="120.0" text="Name" />
+                <TableColumn fx:id="dateColumn" prefWidth="120.0" text="Date" />
+                <TableColumn fx:id="statusColumn" prefWidth="120.0" text="Status" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

@@ -1,0 +1,13 @@
+/.idea/
+/.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Build output
+target/
+**/target/
+**/build/
+
+# OS files
+.DS_Store

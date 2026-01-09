@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="435.0" prefWidth="602.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/22" fx:controller="com.example.studentmangementsystem.AttandanceController">
+    <TableView fx:id="attendanceTable" layoutX="14.0" layoutY="14.0" prefHeight="364.0" prefWidth="571.0">
+        <columns>
+            <TableColumn fx:id="nameColumn" prefWidth="118.64159488677979" text="Name" />
+            <TableColumn fx:id="studentIdColumn" prefWidth="122.26409912109375" text="Student ID" />
+            <TableColumn fx:id="facultyColumn" prefWidth="97.81135559082031" text="Faculty" />
+            <TableColumn fx:id="dateColumn" prefWidth="115.018798828125" text="Date" />
+            <TableColumn fx:id="statusColumn" prefWidth="116.83013916015625" text="Status" />
+        </columns>
+    </TableView>
+    <Button fx:id="backButton" layoutX="534.0" layoutY="387.0" mnemonicParsing="false" text="Back" />
+</AnchorPane>
